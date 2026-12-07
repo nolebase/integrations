@@ -56,7 +56,7 @@ catalog:
   fs-extra: ^11.4.1
   globby: ^16.2.4
   gray-matter: ^4.0.3
-  hast-util-select: ^6.0.4
+  hast-util-select: ^7.0.0
   hast-util-to-text: ^4.0.3
   less: ^4.9.1
   lint-staged: ^16.4.0

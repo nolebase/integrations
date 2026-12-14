@@ -54,7 +54,7 @@ catalog:
   eslint: ^10.15.0
   execa: ^9.6.1
   fs-extra: ^11.4.1
-  globby: ^16.2.4
+  globby: ^17.0.0
   gray-matter: ^4.0.3
   hast-util-select: ^6.0.4
   hast-util-to-text: ^4.0.3

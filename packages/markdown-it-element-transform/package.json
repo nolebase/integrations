@@ -45,7 +45,7 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "markdown-it": ">=14.3.3"
+    "markdown-it": ">=14.5.0"
   },
   "devDependencies": {
     "@types/markdown-it": "catalog:"
